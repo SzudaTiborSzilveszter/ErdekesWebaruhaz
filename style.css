@@ -1,0 +1,207 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: black;
+}
+
+main{
+    background-color: darkgray;
+    margin: auto;
+    width: 80%;
+    border-radius: 5px;
+}
+
+header{
+    display: grid;
+    grid-template-areas: 'c k';
+    grid-template-columns: 100fr 1fr;
+    background-color: white;
+    position: fixed;
+    z-index: 1000;
+    width: 80%;
+    text-align: center;
+    height: 70px;
+    padding: 10px;
+    border-radius: 5px;
+}
+header h1{
+    grid-area: c;
+}
+.kosar{
+    grid-area: k;
+    font-size: 40px;
+}
+#szam{
+    background-color: gray;
+    position: absolute;
+    right: 0;
+    margin-top: 5px;
+    margin-right: 5px;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+}
+
+nav{
+    background-color: white;
+    text-align: center;
+    padding-top: 70px;
+    border-radius: 5px;
+    display: grid;
+    grid-template-columns: 1fr 50px;
+}
+nav ul{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+nav ul li{
+    display: inline-block;
+    margin-right: 10px;
+}
+
+footer{
+    background-color: white;
+    height: 40px;
+    text-align: center;
+    padding-top: 5px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+article{
+    padding-left: 60px;
+    width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-areas: 
+    'd1 d2'
+    'd3 d4'
+    'd5 d6';
+}
+
+.doboz1{
+    position: relative; 
+    margin-top: 10px;
+    padding: 5px;
+    grid-area: d1;
+    background-color: white;
+    width: 75%;
+    height: auto;
+    border-radius: 5px;
+}
+.kiemelt{
+    border-radius: 5px;
+    background-color: red;
+    position: absolute;
+    left: 2%;
+    top: 5%;
+}
+.doboz2{
+    margin-top: 10px;
+    padding: 5px;
+    grid-area: d2;
+    background-color: white;
+    width: 75%;
+    height: auto;
+    border-radius: 5px;
+}
+.doboz3{
+    margin-top: 10px;
+    padding: 5px;
+    grid-area: d3;
+    background-color: white;
+    width: 75%;
+    height: auto;
+    border-radius: 5px;
+}
+.doboz4{
+    margin-top: 10px;
+    padding: 5px;
+    grid-area: d4;
+    background-color: white;
+    width: 75%;
+    height: auto;
+    border-radius: 5px;
+}
+.doboz5{
+    margin-top: 10px;
+    padding: 5px;
+    grid-area: d5;
+    background-color: white;
+    width: 75%;
+    height: auto;
+    border-radius: 5px;
+}
+.doboz6{
+    margin-top: 10px;
+    padding: 5px;
+    grid-area: d6;
+    background-color: white;
+    width: 75%;
+    height: auto;
+    border-radius: 5px;
+}
+
+img{
+    width: 150px;
+    height: 100px;
+    border-radius: 5px;
+}
+
+@media (max-width: 800px){
+    article{
+        display: grid;
+        grid-template-areas: 
+        'd1'
+        'd2'
+        'd3'
+        'd4'
+        'd5'
+        'd6';
+    }
+}
+
+.rating{
+    width: 67px;
+    position: relative;
+}
+.csillag-sz1{
+    color: gold;
+    position: absolute;
+    width: 90%;
+    overflow: hidden;
+}
+.csillag-sz2{
+    color: gold;
+    position: absolute;
+    width: 100%;
+    overflow: hidden;
+}
+.csillag-sz3{
+    color: gold;
+    position: absolute;
+    width: 50%;
+    overflow: hidden;
+}
+.csillag-sz4{
+    color: gold;
+    position: absolute;
+    width: 100%;
+    overflow: hidden;
+}
+.csillag-sz5{
+    color: gold;
+    position: absolute;
+    width: 70%;
+    overflow: hidden;
+}
+.csillag-sz6{
+    color: gold;
+    position: absolute;
+    width: 80%;
+    overflow: hidden;
+}
